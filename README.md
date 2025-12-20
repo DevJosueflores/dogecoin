@@ -1,5 +1,5 @@
 <h1 align="center">
-<img src="https://raw.githubusercontent.com/dogecoin/dogecoin/master/share/pixmaps/dogecoin256.svg" alt="Dogecoin" width="256"/>
+<img src="(https://wooden-green-zjzkiqfazu-dk8dsp27ad.edgeone.dev/A370282E-B94F-41AA-9192-5D363341D576.png](https://wooden-green-zjzkiqfazu-dk8dsp27ad.edgeone.dev/A370282E-B94F-41AA-9192-5D363341D576.png)" alt="Dogecoin" width="256"/>
 <br/><br/>
 Dogecoin Core [DOGE, Ð]  
 </h1>
